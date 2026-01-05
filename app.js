@@ -33,8 +33,7 @@ app.engine("ejs", ejs_mate);
 const MONGO_URL = "mongodb://127.0.0.1:27017/wanderlust";
 
 // Mongoose Cloud connect URL of DB
-const dburl =
-  "mongodb+srv://rahul786:HoLeOSyIRvo48rlL@cluster0.sfsffew.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0";
+const dburl = process.env.ATLASDB_URL;
 
 main()
   .then((res) => {
